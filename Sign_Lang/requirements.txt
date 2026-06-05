@@ -1,0 +1,7 @@
+ultralytics==8.1.26         # For YOLOv11 model support
+opencv-python==4.9.0.80     # For webcam and image processing
+streamlit==1.35.0           # For interactive web app
+numpy==1.26.4               # For numerical operations
+Pillow==10.3.0              # For image handling
+torch==2.3.0                # PyTorch (ensure CUDA compatibility if needed)
+matplotlib==3.8.4           # For plotting training metrics (optional)
